@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Spam Classifier</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+
+<body>
+
+    <main class="container">
+
+        <!-- Header -->
+
+        <div class="header">
+
+            <div class="icon-box">
+
+                🛡️
+
+            </div>
+
+            <div>
+
+                <h1>Spam Classifier</h1>
+
+                <p>AI-powered message filtering</p>
+
+            </div>
+
+        </div>
+
+
+        <!-- Main Card -->
+
+        <div class="card">
+
+            <label for="message">
+                Message Content
+            </label>
+
+
+            <form action="/predict" method="POST">
+
+                <textarea
+                    id="message"
+                    name="message"
+                    placeholder="Paste the email or SMS text here to analyze..."
+                    required
+                ></textarea>
+
+
+                <button type="submit">
+
+                    Analyze Message
+                    <span>→</span>
+
+                </button>
+
+            </form>
+
+
+            <!-- Result -->
+
+            {% if result == "spam" %}
+
+            <div class="result spam">
+
+                <h2>🚨 Spam Detected</h2>
+
+                <p>
+                    This message has been classified as spam
+                    by the machine learning model.
+                </p>
+
+            </div>
+
+
+            {% elif result == "not_spam" %}
+
+            <div class="result safe">
+
+                <h2>✅ Not Spam</h2>
+
+                <p>
+                    This message has been classified as a
+                    legitimate message.
+                </p>
+
+            </div>
+
+            {% endif %}
+
+
+        </div>
+
+
+        <div class="footer">
+
+            Spam Detection System • Machine Learning Project
+
+        </div>
+
+    </main>
+
+</body>
+
+</html>
