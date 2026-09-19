@@ -1,3 +1,5 @@
-streamlit
+Flask
 nltk
-sklearn
+scikit-learn
+numpy
+pandas
