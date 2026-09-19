@@ -1,0 +1,48 @@
+# SYNOPSIS
+
+## Title
+
+**Email Fraud Detection Using Machine Learning**
+
+## Introduction
+
+Email fraud and phishing attacks are common cybersecurity threats in which attackers use deceptive emails to steal sensitive information or trick users into taking harmful actions. Traditional methods based on fixed rules may fail to identify new and evolving fraud patterns. This project proposes a **Machine Learning-based Email Fraud Detection System** that analyzes email content and classifies messages as **legitimate or fraudulent**.
+
+## Problem Statement
+
+The increasing number of phishing and fraudulent emails makes it difficult for users to identify malicious messages manually. Therefore, an automated system is required to analyze email patterns and accurately detect potentially fraudulent emails.
+
+## Objectives
+
+* To develop a machine learning model for detecting fraudulent emails.
+* To preprocess and analyze email text data.
+* To extract meaningful features using **TF-IDF** and other text-based features.
+* To train and compare machine learning classification algorithms.
+* To evaluate the model using accuracy, precision, recall, F1-score, and confusion matrix.
+* To develop a simple web interface for real-time email classification.
+
+## Proposed Methodology
+
+The system will follow these steps:
+
+**Dataset Collection → Data Preprocessing → Feature Extraction → Train-Test Split → Model Training → Model Evaluation → Prediction**
+
+Email text will be cleaned by removing unnecessary characters, converting text to a suitable format, and processing common words. **TF-IDF (Term Frequency-Inverse Document Frequency)** will be used to convert email text into numerical features.
+
+Machine learning algorithms such as **Logistic Regression, Naive Bayes, Random Forest, and Support Vector Machine (SVM)** will be tested. Their performance will be compared using standard classification metrics, and the best-performing model will be selected.
+
+## Technology Used
+
+* **Programming Language:** Python
+* **Libraries:** Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn
+* **Machine Learning:** Classification, TF-IDF
+* **Frontend:** Streamlit
+* **Model Storage:** Pickle/Joblib
+
+## Expected Outcome
+
+The proposed system will classify an input email as **Fraudulent or Legitimate** with a confidence score. The system will provide a simple and user-friendly interface that can help users identify suspicious emails and reduce the risk of phishing and email-based fraud.
+
+## Future Scope
+
+The system can be enhanced by using **Deep Learning/NLP models**, analyzing email URLs and sender information, detecting malicious attachments, and integrating the model with real-time email services for automated fraud detection.

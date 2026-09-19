@@ -1,2 +1,2 @@
-# email-spam-classifier-new
-End to end code for the email spam classifier project
+# Email-fraud-detection-ML-proj
+An ML-based system that detects fraudulent and phishing emails by analyzing email content and identifying suspicious patterns.
